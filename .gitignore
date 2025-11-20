@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+
+# Cache
+*.log
+*.sqlite3
